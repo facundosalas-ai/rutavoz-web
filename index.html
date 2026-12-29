@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RutaVoz — Guía turística en ruta</title>
+  <style>
+    :root {
+      --bg: #faf6ee;
+      --card: #ffffff;
+      --text: #1e242b;
+      --muted: #52606d;
+      --accent: #e04f33;
+      --accent-dark: #cf3226;
+      --border: rgba(30, 36, 43, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(155deg, #f46b34 0%, #cf3226 100%);
+      color: #fff;
+      padding: 56px 20px 48px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 2.3rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0 auto;
+      max-width: 600px;
+      font-size: 1.08rem;
+      opacity: 0.94;
+    }
+    main {
+      max-width: 780px;
+      margin: -24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+    }
+    h2 { margin-top: 0; font-size: 1.35rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      background: var(--accent);
+      color: #fff;
+    }
+    a.btn.secondary {
+      background: #eef2f6;
+      color: var(--text);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 0 16px 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>RutaVoz</h1>
+    <p>Tu guía turística inteligente en tiempo real para viajes por carretera, narrada en voz alta con voces neuronales naturales.</p>
+  </header>
+  <main>
+    <section class="card">
+      <h2>¿Qué incluye RutaVoz?</h2>
+      <ul>
+        <li><strong>Contexto histórico en ruta:</strong> identifica la localidad y ruta donde te encontrás y te narra un resumen de Wikipedia de menos de 60 segundos.</li>
+        <li><strong>Lugares cercanos por radio (5 a 100 km):</strong> atractivos de naturaleza, historia, sitios abandonados y rincones fuera del circuito turístico.</li>
+        <li><strong>Datos reales para el viajero:</strong> distancia exacta, acceso libre o arancelado, tipo de camino (asfalto, ripio o tierra) y navegación directa a Google Maps o Waze.</li>
+        <li><strong>Audio-guía en segundo plano:</strong> voces neuronales en español, control de velocidad (0.8x a 1.5x), función "Reproducir todo" y respaldo automático sin conexión.</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="./support.html">Soporte y ayuda</a>
+        <a class="btn secondary" href="./privacy.html">Política de privacidad</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    © 2026 Facundo Salas · Contacto: <a href="mailto:facundosalas.sp@gmail.com">facundosalas.sp@gmail.com</a>
+  </footer>
+</body>
+</html>
